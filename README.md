@@ -10,7 +10,7 @@ Place a point to carve a basin. Add a second nearby and watch two rings bend int
 
 [English](README.md) · [한국어](docs/README.ko.md) · [Русский](docs/README.ru.md)
 
-[**Open Riftline in your browser ↗**](https://den9911.github.io/riftline/)
+[**Open Riftline in your browser ↗**](https://d9911.github.io/riftline/)
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-175381?style=flat-square&logo=javascript&logoColor=white) ![Python](https://img.shields.io/badge/Python-214272?style=flat-square&logo=python&logoColor=white) ![SVG](https://img.shields.io/badge/SVG-087f83?style=flat-square&logo=svg&logoColor=white) ![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-172b49?style=flat-square&logo=github&logoColor=white)
 
