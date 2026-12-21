@@ -10,7 +10,7 @@
 
 [English](../README.md) · [한국어](README.ko.md) · [Русский](README.ru.md)
 
-[**브라우저에서 편집기 열기 ↗**](https://den9911.github.io/riftline/)
+[**브라우저에서 편집기 열기 ↗**](https://d9911.github.io/riftline/)
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-175381?style=flat-square&logo=javascript&logoColor=white) ![Python](https://img.shields.io/badge/Python-214272?style=flat-square&logo=python&logoColor=white) ![SVG](https://img.shields.io/badge/SVG-087f83?style=flat-square&logo=svg&logoColor=white) ![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-172b49?style=flat-square&logo=github&logoColor=white)
 
