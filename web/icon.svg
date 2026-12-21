@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" fill="none">
+<title>Riftline</title>
+<defs>
+ <radialGradient id="o" cx=".62" cy=".55" r=".7"><stop stop-color="#113d66"/><stop offset="1" stop-color="#020832"/></radialGradient>
+ <linearGradient id="a" x2=".95" y2=".6"><stop stop-color="#006bff"/><stop offset=".52" stop-color="#29baff"/><stop offset="1" stop-color="#3065ff"/></linearGradient>
+ <linearGradient id="b" x2=".85" y2=".85"><stop stop-color="#1dccfe"/><stop offset="1" stop-color="#39ffd4"/></linearGradient>
+ <path id="ring" d="M22 90C28 67 60 65 88 41S145 10 136 52C123 101 151 151 94 138C63 131 15 118 22 90Z"/>
+ <pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0V16" stroke="#52baff" stroke-opacity=".18"/></pattern>
+</defs>
+<rect width="160" height="160" rx="36" fill="url(#o)"/>
+<rect width="160" height="160" rx="36" fill="url(#grid)"/>
+<g stroke="url(#a)"><use href="#ring" stroke-width="11"/><use href="#ring" transform="translate(12 13) scale(.86)" stroke-width="2"/></g>
+<g stroke="url(#b)"><use href="#ring" transform="translate(25 26) scale(.71)" stroke-width="12"/><use href="#ring" transform="translate(38 40) scale(.56)" stroke-width="3"/></g>
+<use href="#ring" transform="translate(51 53) scale(.41)" stroke="#57ffc0" stroke-width="16"/>
+<circle cx="87" cy="90" r="5" fill="#adffdf"/>
+<path stroke="#bfeeff" stroke-width="2" d="M19 32h24M31 20v24M141 123h10m-5-5v10" opacity=".8"/>
+</svg>
